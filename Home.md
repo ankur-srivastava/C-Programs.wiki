@@ -1,0 +1,1 @@
+This Repository has been created to publish simple C Programs which implement standard Data Structures.
